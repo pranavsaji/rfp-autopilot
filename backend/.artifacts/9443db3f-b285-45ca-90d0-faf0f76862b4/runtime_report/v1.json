@@ -1,0 +1,10 @@
+{
+  "errors": [
+    "frontend build failed"
+  ],
+  "logs": {
+    "python_compile": "Listing '.'...\nListing './app'...\nCompiling './app/main.py'...\nListing './app/tests'...\nCompiling './app/tests/test_main.py'...\n",
+    "frontend_build": "\n> enterprise-procurement-ui@1.0.0 build\n> tsc && vite build --mode production\n\nsh: tsc: command not found\n"
+  },
+  "repo_dir": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/runtime_exec"
+}

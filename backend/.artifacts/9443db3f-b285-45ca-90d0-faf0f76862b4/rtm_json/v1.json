@@ -1,0 +1,98 @@
+[
+  {
+    "req_id": "FR-001",
+    "statement": "The system must allow procurement officers to create and submit purchase requests.",
+    "acceptance_criteria": [
+      "Procurement officers can create purchase requests via the Purchase Request Form UI.",
+      "Purchase requests can be submitted and stored in the system.",
+      "Purchase requests trigger the approval workflow."
+    ],
+    "verification": "Functional testing of purchase request creation and submission workflows.",
+    "priority": "must",
+    "dependencies": [
+      "Procurement Workflow Automation Module",
+      "User Access and Security Management"
+    ]
+  },
+  {
+    "req_id": "FR-002",
+    "statement": "The system must support role-based access control with at least four distinct roles.",
+    "acceptance_criteria": [
+      "System enforces access permissions based on roles: Procurement Officer, Contract Manager, Compliance Auditor, Vendor.",
+      "Users cannot access unauthorized modules or data.",
+      "Role assignments can be managed by administrators."
+    ],
+    "verification": "Security testing including role permission validation and penetration testing.",
+    "priority": "must",
+    "dependencies": [
+      "User Access and Security Management Module"
+    ]
+  },
+  {
+    "req_id": "NFR-001",
+    "statement": "The system shall be hosted in a FedRAMP authorized cloud environment.",
+    "acceptance_criteria": [
+      "Deployment environment is certified FedRAMP authorized.",
+      "Documentation of cloud provider compliance is provided."
+    ],
+    "verification": "Review of cloud provider certification and deployment environment audit.",
+    "priority": "must",
+    "dependencies": []
+  },
+  {
+    "req_id": "NFR-002",
+    "statement": "The system shall maintain 99.9% uptime availability annually.",
+    "acceptance_criteria": [
+      "System uptime metrics demonstrate 99.9% availability over 12 months.",
+      "Monitoring and alerting systems are in place."
+    ],
+    "verification": "Operational monitoring reports and SLA compliance audits.",
+    "priority": "must",
+    "dependencies": [
+      "Infrastructure and Hosting"
+    ]
+  },
+  {
+    "req_id": "FR-003",
+    "statement": "The system must generate compliance reports for FISMA and procurement regulations.",
+    "acceptance_criteria": [
+      "Compliance reports can be generated in PDF and CSV formats.",
+      "Reports include audit trails and regulatory data.",
+      "Reports are accessible to Compliance Auditors."
+    ],
+    "verification": "Functional testing of report generation and format validation.",
+    "priority": "must",
+    "dependencies": [
+      "Compliance and Reporting Module"
+    ]
+  },
+  {
+    "req_id": "FR-004",
+    "statement": "The system must integrate with existing financial management systems via REST APIs.",
+    "acceptance_criteria": [
+      "Real-time bidirectional data exchange with financial systems using REST and OAuth 2.0.",
+      "Purchase orders and payment status are synchronized.",
+      "Integration does not require modifications to existing financial systems."
+    ],
+    "verification": "Integration testing with financial management systems and API validation.",
+    "priority": "must",
+    "dependencies": [
+      "Procurement Workflow Automation Module",
+      "Financial Management System API"
+    ]
+  },
+  {
+    "req_id": "FR-005",
+    "statement": "The UI must comply with Section 508 accessibility standards.",
+    "acceptance_criteria": [
+      "All UI components are keyboard navigable and screen reader compatible.",
+      "Dashboard and forms meet Section 508 compliance.",
+      "Accessibility testing is performed with assistive technologies."
+    ],
+    "verification": "Accessibility testing and compliance certification.",
+    "priority": "must",
+    "dependencies": [
+      "User Interface"
+    ]
+  }
+]

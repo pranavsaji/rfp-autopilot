@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./python_service
+    ports:
+      - '8000:8000'
+    environment:
+      - DATABASE_URL=postgresql://user:password@db:5432/procurement_db
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY=supersecretkey
+    depends_on:
+      - db
+      - redis
+
+  frontend:
+    build: ./ts_web
+    ports:
+      - '5173:5173'
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000/api
+    depends_on:
+      - backend
+
+  db:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: procurement_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    restart: always
+
+volumes:
+  pgdata:

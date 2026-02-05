@@ -1,0 +1,36 @@
+{
+  "test_plan": "This test plan covers functional, security, integration, accessibility, and non-functional requirements for the procurement system. Functional tests will validate purchase request creation, submission, approval workflows (FR-001), role-based access control enforcement (FR-002), compliance report generation (FR-003), and REST API integration with financial systems (FR-004). Security testing includes role permission validation and penetration testing (FR-002). Accessibility testing will verify Section 508 compliance of UI components (FR-005). Non-functional testing includes verifying FedRAMP authorized cloud deployment (NFR-001) and 99.9% uptime availability monitoring (NFR-002). Testing will leverage unit, integration, UI automation, API tests, and manual verification where required. Test environments will include mock financial systems and assistive technology tools for accessibility validation. Continuous integration pipelines will run automated tests on code changes. Key dependencies such as User Access and Security Management, Procurement Workflow Automation, Compliance and Reporting, and Infrastructure modules will be validated in integration tests.",
+  "automated_tests": [
+    {
+      "type": "unit",
+      "path": "python_service/app/tests/test_purchase_request.py",
+      "content": "import unittest\nfrom app.main import create_purchase_request, submit_purchase_request\n\nclass TestPurchaseRequest(unittest.TestCase):\n    def test_create_purchase_request(self):\n        pr = create_purchase_request(user_id='proc_officer_1', data={'item': 'Laptop', 'quantity': 1})\n        self.assertIsNotNone(pr)\n        self.assertEqual(pr['status'], 'draft')\n\n    def test_submit_purchase_request(self):\n        pr = create_purchase_request(user_id='proc_officer_1', data={'item': 'Laptop', 'quantity': 1})\n        result = submit_purchase_request(pr['id'])\n        self.assertTrue(result)\n        # Verify status changed to submitted and approval workflow triggered\n"
+    },
+    {
+      "type": "integration",
+      "path": "python_service/app/tests/test_role_access.py",
+      "content": "import unittest\nfrom app.main import check_user_access, assign_role\n\nclass TestRoleBasedAccess(unittest.TestCase):\n    def test_role_assignment_and_access(self):\n        assign_role('user123', 'Procurement Officer')\n        self.assertTrue(check_user_access('user123', 'PurchaseRequestForm'))\n        self.assertFalse(check_user_access('user123', 'AdminPanel'))\n"
+    },
+    {
+      "type": "integration",
+      "path": "python_service/app/tests/test_api_integration.py",
+      "content": "import unittest\nfrom unittest.mock import patch\nfrom app.main import sync_with_financial_system\n\nclass TestFinancialSystemIntegration(unittest.TestCase):\n    @patch('app.main.requests.post')\n    def test_bidirectional_sync(self, mock_post):\n        mock_post.return_value.status_code = 200\n        response = sync_with_financial_system({'order_id': '1234', 'status': 'paid'})\n        self.assertTrue(response)\n"
+    },
+    {
+      "type": "ui-automation",
+      "path": "ts_web/src/tests/PurchaseRequestForm.test.tsx",
+      "content": "import { render, screen, fireEvent } from '@testing-library/react';\nimport PurchaseRequestForm from '../pages/PurchaseRequestForm';\n\ntest('procurement officer can create and submit purchase request', () => {\n  render(<PurchaseRequestForm />);\n  const input = screen.getByLabelText(/item/i);\n  fireEvent.change(input, { target: { value: 'Laptop' } });\n  const submitButton = screen.getByRole('button', { name: /submit/i });\n  fireEvent.click(submitButton);\n  expect(screen.getByText(/submission successful/i)).toBeInTheDocument();\n});"
+    },
+    {
+      "type": "security",
+      "path": "python_service/app/tests/test_security_roles.py",
+      "content": "import unittest\nfrom app.main import get_user_roles, access_module\n\nclass TestSecurityRoles(unittest.TestCase):\n    def test_unauthorized_access(self):\n        roles = get_user_roles('user_no_access')\n        self.assertNotIn('Procurement Officer', roles)\n        self.assertFalse(access_module('user_no_access', 'PurchaseRequestForm'))\n"
+    },
+    {
+      "type": "accessibility",
+      "path": "ts_web/src/tests/Accessibility.test.tsx",
+      "content": "import { render } from '@testing-library/react';\nimport { axe, toHaveNoViolations } from 'jest-axe';\nimport PurchaseRequestForm from '../pages/PurchaseRequestForm';\n\ndescribe('Accessibility tests', () => {\n  expect.extend(toHaveNoViolations);\n\n  test('PurchaseRequestForm is accessible', async () => {\n    const { container } = render(<PurchaseRequestForm />);\n    const results = await axe(container);\n    expect(results).toHaveNoViolations();\n  });\n});"
+    }
+  ],
+  "findings": []
+}

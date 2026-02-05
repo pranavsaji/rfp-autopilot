@@ -1,0 +1,30 @@
+{"ts": 1770412995.533907, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "run_start", "data": {"provider": "openai", "model": "o3-mini", "debate_mode": true, "files": [".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/_uploads_tmp/RFP265009FINAL01252026.pdf"]}}
+{"ts": 1770412995.5368981, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "rfp_analysis", "agent": "rfp_analyst"}}
+{"ts": 1770413087.551125, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "rfp_analysis", "summary": "The RFP seeks a comprehensive enterprise software solution to manage and streamline government procurement processes. The primary users include procurement officers, contract managers, compliance auditors, and vendors. The deployment context is a secure cloud environment compliant with federal security standards. Compliance with regulations such as FISMA, FedRAMP, and Section 508 accessibility is mandatory. Success criteria include seamless integration with existing financial and contract management systems, high system availability, user-friendly interfaces, and robust security controls to protect sensitive procurement data."}}
+{"ts": 1770413087.5517519, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "compliance_submission", "agent": "compliance_submission"}}
+{"ts": 1770413112.740941, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "compliance_submission", "summary": "Submission checklist created"}}
+{"ts": 1770413112.7420218, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "prd_rtm_generation", "agent": "prd_rtm_author"}}
+{"ts": 1770413179.099841, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "prd_rtm_generation", "summary": "PRD and RTM generated"}}
+{"ts": 1770413179.1005352, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "architecture_selection", "agent": "enterprise_architect"}}
+{"ts": 1770413234.6952891, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "architecture_selection", "summary": "Architecture selected"}}
+{"ts": 1770413234.696262, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "code_generation", "agent": "codegen"}}
+{"ts": 1770413495.925627, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "code_generation", "summary": "Code generated"}}
+{"ts": 1770413495.9270961, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "ui_polish", "agent": "ui_polish"}}
+{"ts": 1770413628.126476, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "ui_polish", "summary": "UI polish suggestions generated"}}
+{"ts": 1770413628.128205, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "automated_testing", "agent": "qa_sdet"}}
+{"ts": 1770413669.0839198, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "automated_testing", "summary": "QA plan produced"}}
+{"ts": 1770413669.085734, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "security_review", "agent": "security"}}
+{"ts": 1770413697.1973069, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "security_review", "summary": "Security review complete"}}
+{"ts": 1770413697.199053, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "performance_review", "agent": "performance"}}
+{"ts": 1770413781.519091, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "performance_review", "summary": "Performance plan complete"}}
+{"ts": 1770413781.520971, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "runtime_execution", "agent": "runtime_executor"}}
+{"ts": 1770413781.861086, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "runtime_execution", "summary": "Runtime checks failed"}}
+{"ts": 1770413781.861703, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "backend_tests", "agent": "backend_tester"}}
+{"ts": 1770413781.907385, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "backend_tests", "summary": "Backend tests failed"}}
+{"ts": 1770413781.907874, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "api_smoke_tests", "agent": "api_smoke_tester"}}
+{"ts": 1770413782.982739, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "api_smoke_tests", "summary": "API smoke tests failed"}}
+{"ts": 1770413782.983902, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "auto_fix_patches", "agent": "patch_fix"}}
+{"ts": 1770413889.2539678, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "auto_fix_patches", "summary": "Patches generated"}}
+{"ts": 1770413889.256178, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_start", "data": {"stage": "release_manifest", "agent": "release_manager"}}
+{"ts": 1770413903.1741729, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "stage_end", "data": {"stage": "release_manifest", "summary": "Release manifest created"}}
+{"ts": 1770413903.2031229, "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4", "event": "run_succeeded", "data": {"download": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/release/release.zip"}}

@@ -1,0 +1,536 @@
+{
+  "9443db3f-b285-45ca-90d0-faf0f76862b4": {
+    "run_id": "9443db3f-b285-45ca-90d0-faf0f76862b4",
+    "status": "succeeded",
+    "created_at": 1770412995.53015,
+    "updated_at": 1770413903.201748,
+    "events": [
+      {
+        "ts": 1770412995.53195,
+        "stage": "queued",
+        "message": "Run queued with 1 file(s)",
+        "data": {}
+      },
+      {
+        "ts": 1770412995.5344331,
+        "stage": "rfp_ingestion",
+        "message": "Storing uploaded files",
+        "data": {}
+      },
+      {
+        "ts": 1770412995.5366342,
+        "stage": "rfp_analysis",
+        "message": "Agent started: rfp_analyst",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413087.5446558,
+        "stage": "rfp_analysis",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "The RFP seeks a comprehensive enterprise software solution to manage and streamline government procurement processes. The primary users include procurement officers, contract managers, compliance auditors, and vendors. The deployment context is a secure cloud environment compliant with federal security standards. Compliance with regulations such as FISMA, FedRAMP, and Section 508 accessibility is ",
+          "artifacts": [
+            "product_spec",
+            "rfp_extraction",
+            "solution_focus"
+          ],
+          "questions": [
+            "Are there preferred cloud providers for hosting the solution?",
+            "What is the expected volume of purchase requests per month?",
+            "Is there an existing identity provider for single sign-on integration?",
+            "Can the vendor provide examples of previous FedRAMP compliant deployments?",
+            "What are the specific reporting formats required beyond PDF and CSV?"
+          ],
+          "risks": [
+            "Delays in integration with legacy financial systems. | Potential project timeline slippage and increased costs. | Early engagement with financial system vendors and thorough API testing.",
+            "Non-compliance with accessibility standards. | Legal and regulatory penalties, reduced user adoption. | Incorporate accessibility testing throughout development and conduct user acceptance testing with disabled users.",
+            "Delays in integration with legacy financial systems | Could delay overall deployment timeline | Early engagement with financial system owners and parallel integration testing.",
+            "Non-compliance with accessibility standards | Potential legal and regulatory penalties | Conduct accessibility audits and remediation during development.",
+            "Security vulnerabilities due to complex integrations | Data breaches and loss of sensitive procurement data | Implement robust security testing and continuous monitoring."
+          ]
+        }
+      },
+      {
+        "ts": 1770413087.550612,
+        "stage": "rfp_analysis",
+        "message": "Agent completed",
+        "data": {
+          "summary": "The RFP seeks a comprehensive enterprise software solution to manage and streamline government procurement processes. The primary users include procurement officers, contract managers, compliance auditors, and vendors. The deployment context is a secure cloud environment compliant with federal security standards. Compliance with regulations such as FISMA, FedRAMP, and Section 508 accessibility is mandatory. Success criteria include seamless integration with existing financial and contract management systems, high system availability, user-friendly interfaces, and robust security controls to protect sensitive procurement data."
+        }
+      },
+      {
+        "ts": 1770413087.5513759,
+        "stage": "compliance_submission",
+        "message": "Agent started: compliance_submission",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413112.737217,
+        "stage": "compliance_submission",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Submission checklist created",
+          "artifacts": [
+            "submission_checklist"
+          ],
+          "questions": [
+            "Are there preferred cloud providers for hosting the solution?",
+            "What is the expected volume of purchase requests per month?",
+            "Is there an existing identity provider for single sign-on integration?",
+            "Can the vendor provide examples of previous FedRAMP compliant deployments?",
+            "What are the specific reporting formats required beyond PDF and CSV?"
+          ],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413112.740077,
+        "stage": "compliance_submission",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Submission checklist created"
+        }
+      },
+      {
+        "ts": 1770413112.7413561,
+        "stage": "prd_rtm_generation",
+        "message": "Agent started: prd_rtm_author",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413179.094479,
+        "stage": "prd_rtm_generation",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "PRD and RTM generated",
+          "artifacts": [
+            "nfr_targets",
+            "prd_md",
+            "rtm_json"
+          ],
+          "questions": [
+            "Are there preferred cloud providers for hosting the solution?",
+            "What is the expected volume of purchase requests per month?",
+            "Is there an existing identity provider for single sign-on integration?",
+            "Can the vendor provide examples of previous FedRAMP compliant deployments?",
+            "What are the specific reporting formats required beyond PDF and CSV?"
+          ],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413179.0992389,
+        "stage": "prd_rtm_generation",
+        "message": "Agent completed",
+        "data": {
+          "summary": "PRD and RTM generated"
+        }
+      },
+      {
+        "ts": 1770413179.100014,
+        "stage": "architecture_selection",
+        "message": "Agent started: enterprise_architect",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413234.6908228,
+        "stage": "architecture_selection",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Architecture selected",
+          "artifacts": [
+            "adrs",
+            "architecture"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413234.6946292,
+        "stage": "architecture_selection",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Architecture selected"
+        }
+      },
+      {
+        "ts": 1770413234.695474,
+        "stage": "code_generation",
+        "message": "Agent started: codegen",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413495.920353,
+        "stage": "code_generation",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Code generated",
+          "artifacts": [
+            "generated_files"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413495.9246132,
+        "stage": "code_generation",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Code generated"
+        }
+      },
+      {
+        "ts": 1770413495.926229,
+        "stage": "ui_polish",
+        "message": "Agent started: ui_polish",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413628.117295,
+        "stage": "ui_polish",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "UI polish suggestions generated",
+          "artifacts": [
+            "patches",
+            "ui_design_checks",
+            "ui_notes"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413628.125605,
+        "stage": "ui_polish",
+        "message": "Agent completed",
+        "data": {
+          "summary": "UI polish suggestions generated"
+        }
+      },
+      {
+        "ts": 1770413628.12696,
+        "stage": "automated_testing",
+        "message": "Agent started: qa_sdet",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413669.077976,
+        "stage": "automated_testing",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "QA plan produced",
+          "artifacts": [
+            "qa_findings",
+            "test_report"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413669.082208,
+        "stage": "automated_testing",
+        "message": "Agent completed",
+        "data": {
+          "summary": "QA plan produced"
+        }
+      },
+      {
+        "ts": 1770413669.084317,
+        "stage": "security_review",
+        "message": "Agent started: security",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413697.1928298,
+        "stage": "security_review",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Security review complete",
+          "artifacts": [
+            "security_report"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413697.196356,
+        "stage": "security_review",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Security review complete"
+        }
+      },
+      {
+        "ts": 1770413697.1976562,
+        "stage": "performance_review",
+        "message": "Agent started: performance",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413781.513799,
+        "stage": "performance_review",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Performance plan complete",
+          "artifacts": [
+            "perf_report"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413781.517656,
+        "stage": "performance_review",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Performance plan complete"
+        }
+      },
+      {
+        "ts": 1770413781.5195541,
+        "stage": "runtime_execution",
+        "message": "Agent started: runtime_executor",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413781.859713,
+        "stage": "runtime_execution",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Runtime checks failed",
+          "artifacts": [
+            "runtime_repo_dir",
+            "runtime_report"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413781.860725,
+        "stage": "runtime_execution",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Runtime checks failed"
+        }
+      },
+      {
+        "ts": 1770413781.861174,
+        "stage": "backend_tests",
+        "message": "Agent started: backend_tester",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413781.900724,
+        "stage": "backend_tests",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Backend tests failed",
+          "artifacts": [
+            "backend_test_report",
+            "runtime_repo_dir"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413781.902174,
+        "stage": "backend_tests",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Backend tests failed"
+        }
+      },
+      {
+        "ts": 1770413781.907472,
+        "stage": "api_smoke_tests",
+        "message": "Agent started: api_smoke_tester",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413782.9790468,
+        "stage": "api_smoke_tests",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "API smoke tests failed",
+          "artifacts": [
+            "api_smoke_report"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413782.981678,
+        "stage": "api_smoke_tests",
+        "message": "Agent completed",
+        "data": {
+          "summary": "API smoke tests failed"
+        }
+      },
+      {
+        "ts": 1770413782.982893,
+        "stage": "auto_fix_patches",
+        "message": "Agent started: patch_fix",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413889.2483919,
+        "stage": "auto_fix_patches",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Patches generated",
+          "artifacts": [
+            "patches"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413889.252606,
+        "stage": "auto_fix_patches",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Patches generated"
+        }
+      },
+      {
+        "ts": 1770413889.254324,
+        "stage": "release_manifest",
+        "message": "Agent started: release_manager",
+        "data": {
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "debate_mode": true
+        }
+      },
+      {
+        "ts": 1770413903.168112,
+        "stage": "release_manifest",
+        "message": "Agent output ready",
+        "data": {
+          "summary": "Release manifest created",
+          "artifacts": [
+            "release_manifest_md"
+          ],
+          "questions": [],
+          "risks": []
+        }
+      },
+      {
+        "ts": 1770413903.172451,
+        "stage": "release_manifest",
+        "message": "Agent completed",
+        "data": {
+          "summary": "Release manifest created"
+        }
+      },
+      {
+        "ts": 1770413903.1743228,
+        "stage": "materialize_repo",
+        "message": "Writing generated repository to disk",
+        "data": {}
+      },
+      {
+        "ts": 1770413903.191731,
+        "stage": "release_candidate",
+        "message": "Packaging release ZIP",
+        "data": {}
+      },
+      {
+        "ts": 1770413903.201741,
+        "stage": "release_candidate",
+        "message": "Release ZIP ready",
+        "data": {}
+      }
+    ],
+    "artifacts": {
+      "rfp_extraction": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/rfp_extraction/v1.json",
+      "solution_focus": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/solution_focus/v1.json",
+      "product_spec": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/product_spec/v1.json",
+      "submission_checklist": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/submission_checklist/v1.json",
+      "prd_md": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/prd_md/v1.md",
+      "rtm_json": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/rtm_json/v1.json",
+      "nfr_targets": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/nfr_targets/v1.json",
+      "architecture": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/architecture/v1.json",
+      "adrs": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/adrs/v1.json",
+      "generated_files": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/generated_files/v1.json",
+      "patches": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/patches/v2.json",
+      "ui_notes": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/ui_notes/v1.txt",
+      "ui_design_checks": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/ui_design_checks/v1.json",
+      "test_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/test_report/v1.json",
+      "qa_findings": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/qa_findings/v1.json",
+      "security_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/security_report/v1.json",
+      "perf_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/perf_report/v1.json",
+      "runtime_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/runtime_report/v1.json",
+      "runtime_repo_dir": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/runtime_repo_dir/v2.txt",
+      "backend_test_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/backend_test_report/v1.json",
+      "api_smoke_report": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/api_smoke_report/v1.json",
+      "release_manifest_md": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/release_manifest_md/v1.md",
+      "generated_repo_dir": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/generated_repo",
+      "release_zip": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/release/release.zip"
+    },
+    "download_path": ".artifacts/9443db3f-b285-45ca-90d0-faf0f76862b4/release/release.zip",
+    "error": null
+  }
+}

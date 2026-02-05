@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+passlib[bcrypt]
+pyjwt
+pydantic[email]
+pytest
+psycopg2-binary
+sqlalchemy
+alembic
+python-dotenv
+cryptography

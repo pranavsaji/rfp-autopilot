@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ADR-001",
+    "decision": "Adopt microservices architecture deployed in FedRAMP authorized cloud",
+    "rationale": "Microservices enable modular development, scalability, and independent deployment. FedRAMP cloud ensures compliance with federal security standards.",
+    "consequences": "Increased operational complexity requiring container orchestration and service mesh; need for robust monitoring and security controls."
+  },
+  {
+    "id": "ADR-002",
+    "decision": "Use OAuth 2.0 for API security and integration with financial systems",
+    "rationale": "OAuth 2.0 is an industry standard for secure delegated access, supporting real-time bidirectional integration without modifying existing financial systems.",
+    "consequences": "Requires management of tokens and secure storage; integration complexity with legacy systems."
+  },
+  {
+    "id": "ADR-003",
+    "decision": "Implement RBAC and MFA for all user authentication and authorization",
+    "rationale": "Ensures strict access control and compliance with federal security mandates, reducing risk of unauthorized access.",
+    "consequences": "Additional user onboarding complexity; need for MFA infrastructure and user support."
+  },
+  {
+    "id": "ADR-004",
+    "decision": "Select PostgreSQL as primary relational database",
+    "rationale": "Open-source, mature, supports advanced security features, and ACID compliance critical for procurement data integrity.",
+    "consequences": "Requires skilled DBAs; must ensure encryption and backup strategies meet federal retention policies."
+  },
+  {
+    "id": "ADR-005",
+    "decision": "Build UI with React.js focusing on Section 508 compliance",
+    "rationale": "React provides flexibility, strong community support, and accessibility tooling to meet Section 508 standards.",
+    "consequences": "Development team must be trained on accessibility best practices; requires thorough accessibility testing."
+  },
+  {
+    "id": "ADR-006",
+    "decision": "Use ELK stack for logging and audit trail management",
+    "rationale": "Provides centralized, searchable logs and audit trails essential for compliance and incident investigation.",
+    "consequences": "Operational overhead to maintain ELK infrastructure; need to secure log data."
+  }
+]

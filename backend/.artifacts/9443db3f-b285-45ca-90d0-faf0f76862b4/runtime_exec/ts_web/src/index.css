@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+input, button, select, textarea {
+  font-size: 1rem;
+  margin: 0.25rem 0 1rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+  background-color: #004085;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+legend {
+  font-weight: bold;
+}
+
+h1, h2 {
+  color: #003366;
+}
+
+a {
+  color: #004085;
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  text-decoration: underline;
+}

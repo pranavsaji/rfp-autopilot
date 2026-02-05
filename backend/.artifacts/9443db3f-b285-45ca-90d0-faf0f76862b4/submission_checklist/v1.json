@@ -1,0 +1,83 @@
+{
+  "submission_method": "Not explicitly stated in extraction; likely electronic submission via procurement portal or email as typical for government RFPs",
+  "submission_deadline": "2026-03-15",
+  "required_documents": [
+    {
+      "name": "Technical Proposal",
+      "mandatory": true,
+      "format": "Not explicitly stated; typically PDF or electronic document",
+      "where_mentioned": "Section 1.5 (submission deadline), general RFP context",
+      "notes": "Should address all functional, security, compliance, integration, UI, and performance requirements."
+    },
+    {
+      "name": "Compliance Documentation",
+      "mandatory": true,
+      "format": "PDF or electronic format",
+      "where_mentioned": "Sections 8.3, 9.1, 6.3, 8.2",
+      "notes": "Must demonstrate compliance with FedRAMP, FISMA, Section 508, and role-based access control."
+    },
+    {
+      "name": "Security Plan",
+      "mandatory": true,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Sections 8.2, 9.3, 9.4",
+      "notes": "Must include role-based access control, encryption, multi-factor authentication."
+    },
+    {
+      "name": "Integration Plan",
+      "mandatory": true,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Section 10.1",
+      "notes": "Must detail integration with existing financial management systems via REST APIs."
+    },
+    {
+      "name": "Accessibility Compliance Statement",
+      "mandatory": true,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Section 6.3",
+      "notes": "Must confirm UI compliance with Section 508 standards."
+    },
+    {
+      "name": "Project Timeline and Milestones",
+      "mandatory": true,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Sections 1.5, 1.6, 12.1",
+      "notes": "Must align with RFP milestones including deployment by 2026-12-31."
+    },
+    {
+      "name": "Data Retention and Management Plan",
+      "mandatory": true,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Section 11.2",
+      "notes": "Must comply with federal record retention policies (7 years)."
+    },
+    {
+      "name": "Vendor References and Past Performance",
+      "mandatory": false,
+      "format": "Not explicitly stated",
+      "where_mentioned": "Questions section (request for FedRAMP compliant deployment examples)",
+      "notes": "Recommended to support compliance and capability claims."
+    }
+  ],
+  "pricing_forms": [
+    {
+      "name": "Cost Proposal",
+      "format": "Not explicitly stated",
+      "where_mentioned": "Section 13.2 (budget estimates)"
+    }
+  ],
+  "signatures": [
+    {
+      "requirement": "Authorized representative signature on proposal documents",
+      "where_mentioned": "Not explicitly stated in extraction; typical government RFP requirement"
+    }
+  ],
+  "compliance_matrix_required": true,
+  "questions": [
+    "Are there preferred cloud providers for hosting the solution?",
+    "What is the expected volume of purchase requests per month?",
+    "Is there an existing identity provider for single sign-on integration?",
+    "Can the vendor provide examples of previous FedRAMP compliant deployments?",
+    "What are the specific reporting formats required beyond PDF and CSV?"
+  ]
+}

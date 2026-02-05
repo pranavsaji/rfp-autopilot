@@ -1,0 +1,12 @@
+[
+  "Defined CSS variables for colors, spacing, typography, and border radius",
+  "Applied consistent margin, padding, and font sizes across inputs, buttons, labels",
+  "Improved focus styles for keyboard navigation and accessibility",
+  "Used semantic HTML elements (main, header, nav, section, fieldset, legend)",
+  "Added ARIA roles and properties for live regions, error messages, and form validation",
+  "Ensured all interactive elements have accessible labels and keyboard focus",
+  "Made layout responsive with max-width container and flexible spacing",
+  "Enhanced color contrast and hover/focus states for buttons",
+  "Added success and error message styling with distinct colors",
+  "Ensured form controls have proper required attributes and validation feedback"
+]
